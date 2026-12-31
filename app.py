@@ -10,6 +10,7 @@ def on_submit(text, tone):
 
 with gr.Blocks(title="AI 自傳修飾小幫手") as demo:
     gr.Markdown("# AI 自傳修飾小幫手")
+    gr.Markdown("使用說明：貼上 50–800 字的自傳，選擇語氣後按「開始改寫」。")
     text_input = gr.Textbox(label="原文輸入框", lines=8)
     tone_dropdown = gr.Dropdown(choices=TONES, label="語氣", value="正式")
     submit_btn = gr.Button("開始改寫")
