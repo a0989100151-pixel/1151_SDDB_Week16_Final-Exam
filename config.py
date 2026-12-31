@@ -1,4 +1,4 @@
-TONES = ["正式", "親切", "熱情"]
+TONES = ["正式", "親切", "簡潔", "熱情"]
 MIN_CHARS = 50
 MAX_CHARS = 800
 MAX_SUGGESTIONS = 3
