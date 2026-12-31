@@ -59,6 +59,7 @@ def process_autobiography(text: str, tone: str, ai_caller):
     status = f"改寫完成，共 {new_len} 字。"
     if orig_len > 0 and new_len > orig_len * 1.5:
         status += "改寫後比原文長很多，請確認內容。"
+    status += "送出前請再自己讀一遍。"
 
     suggestions_text = "\n".join(f"{i + 1}. {s}" for i, s in enumerate(suggestions))
     return status, rewrite_text, suggestions_text
